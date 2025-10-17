@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dunia Pemrograman - Belajar Coding</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>💻 Dunia Pemrograman Modern</h1>
+        <nav>
+            <ul>
+                <li><a href="#web-developer">Web Developer</a></li>
+                <li><a href="#bahasa-populer">Bahasa Populer</a></li>
+                <li><a href="#tips-belajar">Tips Belajar</a></li>
+                <li><a href="#profil">Profil Penulis</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div id="content">
+            <article id="web-developer">
+                <h2>Memulai Karir sebagai Web Developer</h2>
+                <p>Web development adalah salah satu karir paling menjanjikan di era digital ini. Sebagai web developer, Anda akan bertanggung jawab untuk membangun dan memelihara website yang digunakan oleh jutaan pengguna setiap hari. Karir ini menawarkan fleksibilitas tinggi, gaji yang kompetitif, dan peluang untuk bekerja secara remote dari mana saja.</p>
+                <p>Untuk memulai sebagai web developer, Anda perlu menguasai tiga teknologi fundamental yaitu HTML untuk struktur halaman, CSS untuk styling dan tampilan visual, serta JavaScript untuk membuat website menjadi interaktif dan dinamis. Setelah menguasai dasar-dasar ini, Anda bisa melanjutkan dengan mempelajari framework modern seperti React, Vue.js, atau Angular untuk frontend, serta Node.js, Express, atau Django untuk backend development.</p>
+                <img src="images/coding1.jpg" alt="Workspace Developer Modern">
+            </article>
+
+            <article id="bahasa-populer">
+                <h2>Bahasa Pemrograman Populer di 2024</h2>
+                <p>Python tetap menjadi bahasa pemrograman paling populer dan dicintai oleh developer di seluruh dunia. Sintaksnya yang sederhana dan mudah dipahami membuat Python ideal untuk pemula, namun tetap powerful untuk proyek-proyek besar. Python banyak digunakan dalam data science, machine learning, web development dengan Django atau Flask, automation, dan artificial intelligence.</p>
+                <p>JavaScript juga tidak kalah populer, terutama untuk web development. Dengan ekosistem yang sangat kaya termasuk Node.js untuk backend, React dan Vue.js untuk frontend, serta React Native untuk mobile development, JavaScript memungkinkan developer untuk membangun aplikasi full-stack hanya dengan satu bahasa. Bahasa lain yang sedang naik daun adalah TypeScript, Go, Rust, dan Kotlin yang masing-masing memiliki keunggulan dan use case tersendiri.</p>
+                <img src="images/coding2.jpg" alt="Coding Programming Languages">
+            </article>
+
+            <article id="tips-belajar">
+                <h2>Tips Belajar Coding untuk Pemula</h2>
+                <p>Belajar coding bisa terasa menakutkan di awal, tetapi dengan pendekatan yang tepat, siapa saja bisa menjadi programmer handal. Kunci utamanya adalah konsistensi dan praktek. Luangkan waktu setiap hari untuk coding, bahkan jika hanya 30 menit. Mulailah dengan proyek-proyek kecil yang bisa Anda selesaikan dalam beberapa jam atau hari, lalu tingkatkan kompleksitasnya secara bertahap.</p>
+                <p>Jangan takut untuk membuat kesalahan atau error, karena justru dari error-lah Anda akan belajar paling banyak. Bergabunglah dengan komunitas developer seperti GitHub, Stack Overflow, atau forum lokal untuk bertukar ilmu dan mendapat bantuan ketika stuck. Ikuti tutorial online gratis di platform seperti freeCodeCamp, Codecademy, atau YouTube. Yang terpenting, bangun portfolio dengan membuat proyek-proyek nyata yang bisa Anda tunjukkan kepada calon employer atau klien.</p>
+                <img src="images/coding3.jpg" alt="Learning to Code">
+            </article>
+        </div>
+
+        <aside id="profil">
+            <h3>Profil Penulis</h3>
+            <img src="images/kiki.jpg" alt="Foto Profil Qirana Fikriyah">
+            <p class="profile-name">Qirana Fikriyah</p>
+            <p class="profile-title">Pelajar</p>
+            
+            <div class="info">
+                <div class="info-item">
+                    <strong>Email:</strong> qiranafikriyyah@email.com
+                </div>
+                <div class="info-item">
+                    <strong>Lokasi:</strong> Pringsewu,Lampung
+                </div>
+                <div class="info-item">
+                    <strong>Keahlian:</strong> HTML,CSS,Web Development
+                </div>
+                <div class="info-item">
+                    <strong>GitHub:</strong> @qqrrna17
+                </div>
+                <div class="info-item">
+                    <strong>Website:</strong> duniapemrograman.com
+                </div>
+                <div class="info-item" style="margin-top: 15px; padding-top: 15px; border-top: 1px solid #eee;">
+                    <strong>Tentang Saya:</strong><br><br>
+                    Saya adalah seorang pelajar di SMK Telkom Lampung
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; Website Pemrograman Modern</p>
+        <p>Tugas Website - Front end</p>
+        <p>Love Love RPL</p>
+    </footer>
+
+    <script>
+        // Smooth scroll untuk semua anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    const offsetTop = targetElement.offsetTop - 100;
+                    
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
